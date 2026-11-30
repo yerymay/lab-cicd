@@ -6,6 +6,8 @@ Endpoints:
   POST /crash       mata el proceso (simula una caída)
   POST /lento       activa/desactiva el modo lento en ESTA réplica
 """
+
+"Pruebas con curl:"
 import os
 import socket
 import time
